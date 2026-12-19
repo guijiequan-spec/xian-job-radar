@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19 09:46",
+  "generated_at": "2026-12-19 10:00",
   "total": 0,
   "new_count": 0,
   "history_count": 168,
@@ -42,10 +42,10 @@
     {
       "source": "search",
       "source_name": "搜索引擎聚合",
-      "status": "success",
-      "count": 25,
+      "status": "empty",
+      "count": 0,
       "error": "",
-      "note": "来自公开搜索索引摘要，字段可能不完整（薪资/详情以原页面为准），已标注 verified=False"
+      "note": "搜索引擎未返回可用岗位线索"
     }
   ],
   "new_jobs": [],
